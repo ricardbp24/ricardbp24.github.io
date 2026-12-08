@@ -1,67 +1,8 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Página personal de ricardbp24: proyectos y contacto.">
-  <meta name="theme-color" content="#1e3a5f">
-  <title>ricardbp24</title>
-  <style>
-    :root { --ink:#0f172a; --muted:#475569; --accent:#1e3a5f; --soft:#e2e8f0; --bg:#ffffff; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-    header { background: var(--accent); color:#fff; padding: 4rem 1.25rem 3.5rem; }
-    .wrap { max-width: 900px; margin: 0 auto; }
-    header h1 { margin:0 0 .4rem; font-size: 2.2rem; }
-    header p { margin:0; opacity:.9; max-width: 560px; }
-    main .wrap { padding: 2.5rem 1.25rem 1rem; }
-    h2 { font-size: 1.25rem; margin: 0 0 1rem; }
-    .projects { display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
-    .card { border:1px solid var(--soft); border-radius: 10px; padding: 1.2rem; transition: box-shadow .2s, transform .2s; }
-    .card:hover { box-shadow: 0 6px 18px rgba(15,23,42,.08); transform: translateY(-2px); }
-    .card h3 { margin:0 0 .35rem; font-size:1.05rem; }
-    .card p { margin:0; color: var(--muted); font-size:.95rem; }
-    .card a { color: var(--accent); font-weight: 600; text-decoration: none; font-size: .95rem; }
-    .contact { border-top: 1px solid var(--soft); margin-top: 2.5rem; padding-top: 2rem; }
-    .btn { display:inline-block; background: var(--accent); color:#fff; padding: .65rem 1.2rem; border-radius: 8px; text-decoration:none; font-weight:600; }
-    .btn:hover { opacity: .9; }
-    footer { text-align:center; color: var(--muted); font-size:.85rem; padding: 2rem 1rem; }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>ricardbp24</h1>
-      <p>Una breve presentación sobre lo que haces y lo que te interesa.</p>
-    </div>
-  </header>
-
-  <main>
-    <div class="wrap">
-      <h2>Proyectos</h2>
-      <div class="projects">
-        <div class="card">
-          <h3>Proyecto 1</h3>
-          <p>Descripción corta de lo que hace y para quién es.</p>
-        </div>
-        <div class="card">
-          <h3>Proyecto 2</h3>
-          <p>Descripción corta de lo que hace y para quién es.</p>
-        </div>
-        <div class="card">
-          <h3>Proyecto 3</h3>
-          <p>Descripción corta de lo que hace y para quién es.</p>
-        </div>
-      </div>
-
-      <section class="contact">
-        <h2>Contacto</h2>
-        <p>¿Quieres hablar o colaborar? Escríbeme.</p>
-        <a class="btn" href="mailto:tu@email.com">Enviar un correo</a>
-      </section>
-    </div>
-  </main>
-
-  <footer>© 2026 ricardbp24</footer>
-</body>
-</html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ricard Captura — Proyectos web (maqueta)</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap');
+:root{--paper:#f5f2df;--ink:#101019;--red:#ff2b19;--blue:#3039f4;--lime:#c8f52c;--pink:#ff70bd}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Space Grotesk',Arial,sans-serif}a{color:inherit}h1,h2,h3,.number,.brand{font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;line-height:1;margin:0;text-transform:uppercase} .wrap{width:min(1060px,88%);margin:auto}.mono,small,.tag,nav{font-family:'Space Mono',monospace;text-transform:uppercase;font-size:12px}header{border-bottom:2px solid; padding:24px 0}nav,.heading,.meta,footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.brand{font-size:27px}.hero{padding:90px 0 100px}.hero h1{font-size:clamp(75px,13vw,180px);letter-spacing:-.025em}.hero h1 span,.heading span{color:var(--red)}.hero p{font-size:22px;max-width:520px}.cta{display:inline-block;background:var(--lime);border:2px solid;box-shadow:5px 5px var(--ink);padding:14px 20px;text-decoration:none;font-weight:700}.ticker{background:var(--ink);color:var(--paper);padding:15px;text-align:center;transform:rotate(-.5deg);letter-spacing:3px}.projects{padding:90px 0 110px}.heading{align-items:end;margin-bottom:50px}.heading h2{font-size:clamp(64px,9vw,140px)}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}.project{border:2px solid var(--ink);box-shadow:7px 7px var(--ink);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:340px;transition:transform .2s,box-shadow .2s;cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}.project:hover,.project:focus-visible{transform:translate(-3px,-6px) rotate(0);box-shadow:11px 12px var(--ink)}.one{grid-column:span 3;background:var(--red);transform:rotate(-1deg);min-height:420px}.two{grid-column:span 2;background:var(--blue);color:var(--paper);transform:rotate(2deg);align-self:end}.three{grid-column:span 2;background:var(--lime);transform:rotate(1deg)}.four{grid-column:span 3;background:var(--pink);transform:rotate(-2deg)}.number{font-size:84px;opacity:.35;margin-top:24px}.project h3{font-size:clamp(32px,4vw,62px)}.project p{font-size:17px;line-height:1.5;max-width:440px;margin:12px 0 22px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{border:1px solid;padding:4px 7px;font-size:11px}.aviso{border:2px dashed var(--ink);padding:10px 14px;margin:0 0 30px;background:#fffbe0}.about{background:var(--blue);color:var(--paper);border-top:2px solid var(--ink);padding:105px 0}.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about h2{font-size:clamp(65px,8vw,120px)}.about h2 span{display:inline-block;background:var(--lime);color:var(--ink);transform:rotate(2deg);padding:0 10px}.about p{font-size:22px;line-height:1.35}footer{background:var(--ink);color:var(--paper);padding:35px 0}footer .wrap{align-items:end}footer h2{font-size:clamp(42px,8vw,125px)}footer h2 span{color:var(--lime)}dialog{background:var(--paper);color:var(--ink);border:2px solid;box-shadow:8px 8px var(--ink);padding:30px;max-width:min(520px,88vw)}dialog::backdrop{background:#101019bb}dialog h3{font-size:48px}dialog button{float:right;cursor:pointer;background:var(--lime);border:2px solid;padding:8px 12px}button:focus-visible,a:focus-visible{outline:3px dashed currentColor;outline-offset:5px}@media(max-width:700px){.hero{padding:60px 0}.heading,footer .wrap{align-items:start;flex-direction:column}.cards{display:flex;flex-direction:column;gap:25px}.project{min-height:300px;align-self:stretch}.about .wrap{grid-template-columns:1fr}.about,.projects{padding:65px 0}.about p{font-size:19px}nav{gap:10px}.brand{font-size:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body><header><nav class="wrap"><a class="brand" href="#inicio">Ricard Captura</a><div><a href="#proyectos">Proyectos</a> · <a href="#sobre-mi">Sobre mí</a></div></nav></header><main><section class="hero wrap" id="inicio"><small>Diseño web independiente / 2026</small><h1>RICARD<br><span>CAPTURA.</span></h1><p>Webs con personalidad. Ideas que no pasan desapercibidas.</p><a class="cta" href="#proyectos">Ver proyectos ↓</a></section><div class="ticker mono">DISEÑO WEB ✳ CREATIVIDAD ✳ PROYECTOS DIGITALES</div><section class="projects wrap" id="proyectos"><div class="heading"><h2>PROYEC<span>TOS</span></h2><small>(04) Ejemplos de maqueta</small></div><p class="aviso mono">Los proyectos de esta página son ejemplos ilustrativos, no trabajos reales de clientes.</p><div class="cards">
+<button class="project one"><div class="meta mono"><span>Web para panadería</span><span>Ejemplo</span></div><div><div class="number">01</div><h3>Horno Lumbre</h3><p>Ejemplo de web para una panadería: carta del día, encargos y la historia del obrador.</p><div class="tags"><span class="tag">Diseño</span><span class="tag">Carta online</span></div></div></button>
+<button class="project two"><div class="meta mono"><span>Escuela de surf</span><span>Ejemplo</span></div><div><div class="number">02</div><h3>Ola Surf Club</h3><p>Ejemplo de web con reservas de clases y parte de olas.</p><div class="tags"><span class="tag">Reservas</span><span class="tag">Móvil</span></div></div></button>
+<button class="project three"><div class="meta mono"><span>Portafolio de arquitectura</span><span>Ejemplo</span></div><div><div class="number">03</div><h3>Estudio Trece</h3><p>Ejemplo de portafolio a pantalla completa, con las imágenes como protagonistas.</p><div class="tags"><span class="tag">Portafolio</span><span class="tag">Fotografía</span></div></div></button>
+<button class="project four"><div class="meta mono"><span>Festival de música</span><span>Ejemplo</span></div><div><div class="number">04</div><h3>Feria Sonora</h3><p>Ejemplo de web de evento con cartel, horarios y entradas.</p><div class="tags"><span class="tag">Evento</span><span class="tag">Entradas</span></div></div></button></div></section><section class="about" id="sobre-mi"><div class="wrap"><h2>Sobre<br><span>mí</span></h2><div><p>Me gustan las webs que se atreven: letras grandes, colores vivos y una idea clara detrás de cada pantalla.</p><p>Esta página es una maqueta de ejemplo. Sustituye los proyectos por los tuyos cuando los tengas.</p></div></div></section></main><footer><div class="wrap"><h2>Ricard <span>Captura</span></h2><small>© 2026 · Proyectos web</small></div></footer><dialog id="detail"><button aria-label="Cerrar" id="close">✕</button><small>Proyecto de ejemplo</small><h3 id="dt"></h3><p id="dp"></p><p class="mono">Enlace al proyecto pendiente de configurar.</p></dialog><script>const d=document.querySelector('#detail');document.querySelectorAll('.project').forEach(p=>p.addEventListener('click',()=>{document.querySelector('#dt').textContent=p.querySelector('h3').textContent;document.querySelector('#dp').textContent=p.querySelector('p').textContent;d.showModal()}));document.querySelector('#close').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});</script></body></html>
